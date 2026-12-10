@@ -7,7 +7,7 @@ PS4='+$(date +"%T.%3N"): '
 sudo apt update
 sudo apt install --yes xrdp xsel
 sudo adduser xrdp ssl-cert
-xsel -bc && xsel -pc
+echo 'xsel -bc && xsel -pc' >> ~/.bashrc
 
 ## 2. Make RDP sessions load the full Ubuntu GNOME desktop
 cat > ~/.xsessionrc <<'EOF'

@@ -5,7 +5,7 @@ PS4='+$(date +"%T.%3N"): '
 
 ## 1. Install xrdp (xorgxrdp comes with it) and let it read the TLS key and xsel and clear paste buffer
 sudo apt update
-sudo apt install -yes xrdp xsel
+sudo apt install --yes xrdp xsel
 sudo adduser xrdp ssl-cert
 xsel -bc && xsel -pc
 

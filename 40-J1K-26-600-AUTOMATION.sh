@@ -31,4 +31,4 @@ ip -4 addr # note Jump's address on the endpoint network
 grep -E '^\s*AutomaticLoginEnable' /etc/gdm3/custom.conf 
 
 ## 7. Reboot (check if needed)
-###sudo reboot
+sudo reboot

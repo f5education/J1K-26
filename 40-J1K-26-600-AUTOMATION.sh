@@ -1,4 +1,7 @@
 # Temporary Setup RDP Session
+## 0. Enable debugging
+set -x
+PS4='+$(date +"%T.%3N"): '
 
 ## 1. Install xrdp (xorgxrdp comes with it) and let it read the TLS key and xsel and clear paste buffer
 sudo apt update

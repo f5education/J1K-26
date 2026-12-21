@@ -15,6 +15,6 @@ def instructions():
         'statusCode': 200,
         'body': json.dumps({
             'namespace': namespace,
-            'ip_addr_jp-arc2-eu': ip_addr_jp-arc2-eu
+            'ip_addr_jp_arc2_eu': ip_addr_jp_arc2_eu
         })
     }
